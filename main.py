@@ -8,8 +8,8 @@ price call for tomorrow plus the single catalyst behind it.
 from pathlib import Path
 
 ENTRY = (
-    "SOL closes tomorrow at $66.40 as perp shorts stacked above today's "
-    "$63.27 high are forced to buy back through $64, turning stops into demand."
+    "SOL closes tomorrow at $66.40 as perp shorts trapped above today's "
+    "$63.27 high must buy back through $64, turning their stops into the bid."
 )
 
 

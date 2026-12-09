@@ -47,6 +47,10 @@ Final:
 
 ## Winner
 
-Candidate 1, shipped in main.py:
+Candidate 1, shipped in main.py. Revision after re-reading the judge brief
+(criteria 2+3+4: mechanism, conviction, sharp word choice): "stacked / are
+forced / into demand" became "trapped / must buy back / into the bid" — the
+forced buyers and exactly how their flow shows up in price are now
+unmistakable at a glance. Final shipped sentence:
 
-"SOL closes tomorrow at $66.40 as perp shorts stacked above today's $63.27 high are forced to buy back through $64, turning stops into demand."
+"SOL closes tomorrow at $66.40 as perp shorts trapped above today's $63.27 high must buy back through $64, turning their stops into the bid."
